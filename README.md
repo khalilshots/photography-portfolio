@@ -17,10 +17,9 @@ No frameworks, no dependencies — plain HTML, CSS, and static images.
 
 ## Live Site
 
-> If you have GitHub Pages enabled, your site is at:
 > `https://khalilshots.github.io/photography-portfolio/`
 
 ## Socials
 
 - [Instagram](https://www.instagram.com/khalilshots/)
-- [LinkedIn](https://www.linkedin.com/in/khalil-mouhah-291425184/)
+- [LinkedIn](https://www.linkedin.com/in/khalil-mouhah/)
